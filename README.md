@@ -68,3 +68,18 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+
+For Frontend we create the below pages
+
+1) Home
+2) Product Listing
+3) Product Details
+4) Cart
+5) sign in
+6) Sign Up
+7) my List
+8) Orders
+9) Search
+10) my account
+11) contact
